@@ -1,0 +1,34 @@
+# ============================================================
+# LLM Wiki Agent — .gitignore
+# ============================================================
+
+# 私密資料夾（本地專用，永不上傳 Git）
+private/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+
+# Obsidian / Smart Connections 插件快取
+.smtcmp_vector_db.tar.gz
+.smtcmp_json_db/
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# 臨時與備份檔
+*.tmp
+*.bak
+*.swp
+*~
+
+# Node / Python 工具（若未來擴充）
+node_modules/
+__pycache__/
+*.pyc
+.venv/
