@@ -19,11 +19,10 @@ LLM Wiki Agent 是一套以 Claude AI 驅動的個人知識庫系統。你只需
 
 ## 前置需求
 
-| 工具 | 必要 | 說明 | 安裝方式 |
-|------|------|------|----------|
-| git | 是 | 版本控制 | [git-scm.com](https://git-scm.com/) |
-| Claude Code | 是 | AI 執行環境 | [claude.ai/code](https://claude.ai/code) |
-| Obsidian | 建議 | Wiki 瀏覽器 | [obsidian.md](https://obsidian.md/) |
+| 工具 | 說明 | 安裝方式 |
+|------|------|----------|
+| git | 版本控制 | [git-scm.com](https://git-scm.com/) |
+| Claude Code | AI 執行環境 | [claude.ai/code](https://claude.ai/code) |
 
 ---
 
@@ -173,28 +172,6 @@ lint wiki
 - 你想讓 AI 參考但不想進版本控制的資料
 
 > 注意：`private/` 只存在你本機。換電腦或重新 clone repo 後，這個資料夾的內容不會還原。需要備份請自行處理。
-
----
-
-## 用 Obsidian 瀏覽 Wiki
-
-[Obsidian](https://obsidian.md/) 是免費的 Markdown 筆記工具，專為這類 wiki 設計，強烈建議搭配使用。
-
-### 為什麼用 Obsidian？
-
-- **`[[wikilinks]]` 直接點擊**：wiki 頁面裡的 `[[wiki/entities/...]]` 互相引用，在 Obsidian 中會渲染成可點擊的連結
-- **知識圖譜（Graph View）**：視覺化所有頁面之間的連結關係，一眼看出知識架構
-- **全文搜尋**：瞬間找到跨目錄的任何內容
-- **即時預覽**：Markdown 表格、frontmatter、callout 全部正確渲染
-
-### 設定方式
-
-1. 下載安裝 [Obsidian](https://obsidian.md/)
-2. 開啟 Obsidian → 點「Open folder as vault」
-3. 選擇你的 wiki 根目錄（例如 `~/my-wiki`）
-4. 完成 — 直接開始瀏覽
-
-> Obsidian 設定檔會存放在 `.obsidian/`，其中的 `workspace.json` 已被 `.gitignore` 排除，不影響版本控制。
 
 ---
 
