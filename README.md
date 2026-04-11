@@ -62,10 +62,25 @@ You       ← ask questions, get cited answers
 
 Files in `private/` are always gitignored — safe for credentials, drafts with sensitive info, or anything you want Claude to see but never commit.
 
+## Viewing the Wiki with Obsidian
+
+The wiki pages use `[[wikilinks]]` — they render perfectly in [Obsidian](https://obsidian.md/), a free Markdown editor that gives you:
+
+- Clickable `[[wiki/entities/...]]` cross-references
+- Graph view to visualize knowledge connections
+- Search across all notes instantly
+
+**Setup:** Open Obsidian → "Open folder as vault" → select your wiki directory (e.g. `~/my-wiki`).
+
+> Obsidian is optional but strongly recommended for browsing and navigating the wiki.
+
 ## Requirements
 
-- [git](https://git-scm.com/)
-- [Claude Code](https://claude.ai/code)
+| Tool | Required | Purpose |
+|------|----------|---------|
+| [git](https://git-scm.com/) | Yes | Version control |
+| [Claude Code](https://claude.ai/code) | Yes | AI engine |
+| [Obsidian](https://obsidian.md/) | Recommended | Browse & navigate wiki |
 
 ## License
 
